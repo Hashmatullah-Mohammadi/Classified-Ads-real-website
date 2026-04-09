@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassiFind | Browse All Ads</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/header.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/footer.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/ads.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+        <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-wrapper">
+                <div class="contact-info">
+                    <a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (555) 123-4567</a>
+                    <a href="mailto:info@classifind.com"><i class="fas fa-envelope"></i> info@classifind.com</a>
+                </div>
+                <div class="user-links">
+                    <a href="pages/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="pages/register.html"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Header -->
+    <div class="main-header">
+        <div class="container">
+            <div class="main-header-wrapper">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fas fa-ad"></i>
+                        <span>Classi<span>Find</span></span>
+                    </a>
+                </div> 
+                <div class="search-bar">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search for cars, properties, jobs...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Post Ad</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i> 
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-menu" id="navMenu">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="ads.html" class="active"><i class="fas fa-list"></i> All Ads</a></li>
+                <li><a href="categories.html"><i class="fas fa-th-large"></i> Categories</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-search"></i>
+                Browse All Ads
+            </h1>
+            <p class="page-subtitle">Discover amazing deals in your area</p>
+            <div class="search-stats" id="searchStats">
+                <span class="stat-item">
+                    <i class="fas fa-ad"></i>
+                    <strong id="totalAdsCount">0</strong> Ads Found
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <section class="ads-page-section">
+        <div class="container">
+            <div class="ads-page-layout">
+                
+                <!-- ==================== SIDEBAR FILTERS ==================== -->
+                <aside class="ads-sidebar" id="adsSidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-filter"></i> Filters</h3>
+                        <button class="btn-clear-filters" id="clearFilters">
+                            <i class="fas fa-times"></i> Clear All
+                        </button>
+                    </div>
+
+                    <!-- Search Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-search"></i> Search</h4>
+                        <div class="filter-search">
+                            <input type="text" id="filterSearch" placeholder="Search ads...">
+                        </div>
+                    </div>
+
+                    <!-- Category Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-th-large"></i> Category</h4>
+                        <div class="filter-options" id="categoryFilters">
+                            <label class="filter-option">
+                                <input type="checkbox" value="all" checked>
+                                <span class="checkmark"></span>
+                                <span class="filter-label">All Categories</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="cars">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-car"></i> Cars & Vehicles</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="property">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-building"></i> Property</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="jobs">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-briefcase"></i> Jobs</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="electronics">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-mobile-alt"></i> Electronics</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="furniture">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-couch"></i> Furniture</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="services">
+                                <span class="checkmark"></span>
+                                <span class="filter-label"><i class="fas fa-tools"></i> Services</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price Range Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-dollar-sign"></i> Price Range</h4>
+                        <div class="price-range-inputs">
+                            <div class="price-input">
+                                <label>Min</label>
+                                <input type="number" id="priceMin" placeholder="$0">
+                            </div>
+                            <div class="price-input">
+                                <label>Max</label>
+                                <input type="number" id="priceMax" placeholder="$100,000">
+                            </div>
+                        </div>
+                        <input type="range" id="priceRange" min="0" max="1000000" value="1000000" class="price-slider">
+                        <div class="price-display">Up to $<span id="priceRangeValue">1,000,000</span></div>
+                    </div>
+
+                    <!-- Condition Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-tag"></i> Condition</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="new" class="condition-filter">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">New</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="used" class="condition-filter">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Used</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="refurbished" class="condition-filter">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Refurbished</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Location Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
+                        <div class="filter-search">
+                            <input type="text" id="locationFilter" placeholder="Enter city or state...">
+                        </div>
+                    </div>
+
+                    <!-- Date Posted Filter -->
+                    <div class="filter-group">
+                        <h4><i class="fas fa-calendar"></i> Date Posted</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="radio" name="dateFilter" value="all" checked>
+                                <span class="checkmark radio"></span>
+                                <span class="filter-label">Any Time</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="dateFilter" value="today">
+                                <span class="checkmark radio"></span>
+                                <span class="filter-label">Today</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="dateFilter" value="week">
+                                <span class="checkmark radio"></span>
+                                <span class="filter-label">This Week</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="dateFilter" value="month">
+                                <span class="checkmark radio"></span>
+                                <span class="filter-label">This Month</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn-apply-filters" id="applyFilters">
+                        <i class="fas fa-check"></i> Apply Filters
+                    </button>
+                </aside>
+
+                <!-- ==================== ADS CONTENT ==================== -->
+                <div class="ads-content">
+                    
+                    <!-- Toolbar -->
+                    <div class="ads-toolbar">
+                        <div class="toolbar-left">
+                            <button class="btn-toggle-filters" id="toggleFilters">
+                                <i class="fas fa-filter"></i> Filters
+                            </button>
+                            <div class="view-mode-toggle">
+                                <button class="view-btn active" id="gridViewBtn" title="Grid View">
+                                    <i class="fas fa-th"></i>
+                                </button>
+                                <button class="view-btn" id="listViewBtn" title="List View">
+                                    <i class="fas fa-list"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="toolbar-right">
+                            <div class="sort-dropdown">
+                                <label>Sort by:</label>
+                                <select id="sortSelect">
+                                    <option value="newest">Newest First</option>
+                                    <option value="oldest">Oldest First</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="title-az">Title: A-Z</option>
+                                    <option value="title-za">Title: Z-A</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Active Filters Display -->
+                    <div class="active-filters" id="activeFilters" style="display: none;">
+                        <span class="active-filters-label"><i class="fas fa-filter"></i> Active Filters:</span>
+                        <div class="active-filters-list" id="activeFiltersList">
+                            <!-- Active filters loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Ads Grid -->
+                    <div class="ads-grid" id="adsContainer">
+                        <!-- Ads loaded by JS -->
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="empty-state" id="emptyState" style="display: none;">
+                        <i class="fas fa-search"></i>
+                        <h3>No Ads Found</h3>
+                        <p>Try adjusting your filters or search criteria</p>
+                        <button class="btn-reset-filters" id="resetFilters">
+                            <i class="fas fa-redo"></i> Reset Filters
+                        </button>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" id="pagination">
+                        <!-- Pagination loaded by JS -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NEWSLETTER SECTION ==================== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h2>Stay Updated with Latest Ads</h2>
+                <p>Subscribe to get notifications about new ads in your favorite categories</p>
+                <form class="newsletter-form-large" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">
+                        <i class="fas fa-paper-plane"></i> Subscribe Now
+                    </button>
+                </form>
+                <p class="newsletter-note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-ad"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                <span>Classi</span><span>Find</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            The ultimate classified ads platform where buyers and sellers connect. 
+                            Find anything you need or sell what you have - completely free!
+                        </p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="ads.html"><i class="fas fa-chevron-right"></i> All Ads</a></li>
+                            <li><a href="post-ad.html"><i class="fas fa-chevron-right"></i> Post an Ad</a></li>
+                            <li><a href="profile.html"><i class="fas fa-chevron-right"></i> My Profile</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Categories</h3>
+                        <ul class="footer-links">
+                            <li><a href="ads.html?category=cars"><i class="fas fa-chevron-right"></i> Cars & Vehicles</a></li>
+                            <li><a href="ads.html?category=property"><i class="fas fa-chevron-right"></i> Property & Real Estate</a></li>
+                            <li><a href="ads.html?category=jobs"><i class="fas fa-chevron-right"></i> Jobs & Careers</a></li>
+                            <li><a href="ads.html?category=electronics"><i class="fas fa-chevron-right"></i> Electronics</a></li>
+                            <li><a href="ads.html?category=furniture"><i class="fas fa-chevron-right"></i> Furniture</a></li>
+                            <li><a href="ads.html?category=services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business Avenue, New York, NY 10001</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> support@classifind.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                        </ul>
+                        
+                        <div class="footer-newsletter">
+                            <div class="newsletter-title">
+                                <i class="fas fa-envelope"></i> Subscribe to Newsletter
+                            </div>
+                            <form class="newsletter-form" id="footerNewsletterForm">
+                                <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                                <button type="submit" class="newsletter-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        &copy; 2025 <strong>ClassiFind</strong>. All rights reserved. Made with <i class="fas fa-heart"></i> for you
+                    </div>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/ads.js"></script>
+</body>
+</html>

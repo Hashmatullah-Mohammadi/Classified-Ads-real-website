@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassiFind | Ad Detail</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/header.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/footer.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/ad-detail.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-wrapper">
+                <div class="contact-info">
+                    <a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (555) 123-4567</a>
+                    <a href="mailto:info@classifind.com"><i class="fas fa-envelope"></i> info@classifind.com</a>
+                </div>
+                <div class="user-links">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-header">
+        <div class="container">
+            <div class="main-header-wrapper">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fas fa-ad"></i>
+                        <span>Classi<span>Find</span></span>
+                    </a>
+                </div> 
+                <div class="search-bar">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search for cars, properties, jobs...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Post Ad</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i> 
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="ads.html" class="active"><i class="fas fa-list"></i> All Ads</a></li>
+                <li><a href="categories.html"><i class="fas fa-th-large"></i> Categories</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==================== BREADCRUMB ==================== -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="breadcrumb" id="breadcrumb">
+                <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <a href="ads.html">Ads</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current" id="breadcrumbTitle">Ad Detail</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== AD DETAIL SECTION ==================== -->
+    <section class="ad-detail-section">
+        <div class="container">
+            <div class="ad-detail-grid">
+                
+                <!-- LEFT: Main Content -->
+                <div class="ad-detail-main">
+                    
+                    <!-- Image Gallery -->
+                    <div class="ad-gallery">
+                        <div class="ad-gallery-main">
+                            <img id="mainImage" src="" alt="Ad Image" class="main-ad-image">
+                            <div class="gallery-badge" id="galleryBadge">
+                                <i class="fas fa-images"></i> <span id="imageCount">1</span> Photos
+                            </div>
+                            <div class="gallery-actions">
+                                <button class="gallery-btn" id="prevImage" title="Previous Image">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="gallery-btn" id="nextImage" title="Next Image">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="ad-gallery-thumbs" id="galleryThumbs">
+                            <!-- Thumbnails loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Ad Info -->
+                    <div class="ad-info-card">
+                        <div class="ad-info-header">
+                            <div>
+                                <h1 class="ad-detail-title" id="adTitle">Loading...</h1>
+                                <div class="ad-meta">
+                                    <span class="ad-category" id="adCategory">
+                                        <i class="fas fa-tag"></i> <span>Loading...</span>
+                                    </span>
+                                    <span class="ad-location">
+                                        <i class="fas fa-map-marker-alt"></i> <span id="adLocation">Loading...</span>
+                                    </span>
+                                    <span class="ad-date">
+                                        <i class="fas fa-calendar"></i> <span id="adDate">Loading...</span>
+                                    </span>
+                                    <span class="ad-views">
+                                        <i class="fas fa-eye"></i> <span id="adViews">0</span> views
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="ad-actions-header">
+                                <button class="btn-icon" id="favoriteBtn" title="Add to Favorites">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="btn-icon" id="shareBtn" title="Share">
+                                    <i class="fas fa-share-alt"></i>
+                                </button>
+                                <button class="btn-icon" id="reportBtn" title="Report">
+                                    <i class="fas fa-flag"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="ad-price-section">
+                            <div class="ad-price-large" id="adPrice">$0</div>
+                            <div class="ad-condition" id="adCondition">
+                                <span class="condition-badge">New</span>
+                            </div>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="ad-description">
+                            <h2 class="section-heading"><i class="fas fa-align-left"></i> Description</h2>
+                            <div class="description-content" id="adDescription">
+                                Loading description...
+                            </div>
+                        </div>
+
+                        <!-- Features & Specifications -->
+                        <div class="ad-features">
+                            <h2 class="section-heading"><i class="fas fa-list-check"></i> Features & Specifications</h2>
+                            <div class="features-grid" id="adFeatures">
+                                <!-- Features loaded by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Seller Notes -->
+                        <div class="ad-seller-notes">
+                            <h2 class="section-heading"><i class="fas fa-comment-dots"></i> Seller's Notes</h2>
+                            <div class="seller-notes-content" id="sellerNotes">
+                                <!-- Notes loaded by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Safety Tips -->
+                        <div class="safety-tips-box">
+                            <h3><i class="fas fa-shield-alt"></i> Safety Tips</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Meet seller at a safe public place</li>
+                                <li><i class="fas fa-check-circle"></i> Inspect the item before buying</li>
+                                <li><i class="fas fa-check-circle"></i> Pay only after collecting the item</li>
+                                <li><i class="fas fa-times-circle"></i> Never send money in advance</li>
+                                <li><i class="fas fa-times-circle"></i> Don't share personal information</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Comments Section -->
+                    <div class="ad-comments-card">
+                        <h2 class="section-heading">
+                            <i class="fas fa-comments"></i> Comments 
+                            <span class="comments-count" id="commentsCount">(0)</span>
+                        </h2>
+                        
+                        <!-- Add Comment Form -->
+                        <div class="add-comment-form">
+                            <form id="commentForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label><i class="fas fa-user"></i> Your Name</label>
+                                        <input type="text" id="commentName" placeholder="Enter your name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label><i class="fas fa-envelope"></i> Your Email</label>
+                                        <input type="email" id="commentEmail" placeholder="Enter your email" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fas fa-comment"></i> Your Comment</label>
+                                    <textarea id="commentText" rows="4" placeholder="Write your comment here..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit-comment">
+                                    <i class="fas fa-paper-plane"></i> Post Comment
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Comments List -->
+                        <div class="comments-list" id="commentsList">
+                            <!-- Comments loaded by JS -->
+                            <div class="no-comments">
+                                <i class="fas fa-comment-slash"></i>
+                                <p>No comments yet. Be the first to comment!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Sidebar -->
+                <div class="ad-detail-sidebar">
+                    
+                    <!-- Price & Action Card -->
+                    <div class="sidebar-card price-action-card">
+                        <div class="sidebar-price" id="sidebarPrice">$0</div>
+                        <div class="sidebar-actions">
+                            <button class="btn-primary-action" id="callSellerBtn">
+                                <i class="fas fa-phone"></i> Call Seller
+                            </button>
+                            <button class="btn-secondary-action" id="chatBtn">
+                                <i class="fas fa-comment-dots"></i> Send Message
+                            </button>
+                            <button class="btn-outline-action" id="makeOfferBtn">
+                                <i class="fas fa-hand-holding-usd"></i> Make an Offer
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Seller Info Card -->
+                    <div class="sidebar-card seller-card">
+                        <h3><i class="fas fa-user-circle"></i> Seller Information</h3>
+                        <div class="seller-info-content">
+                            <div class="seller-avatar">
+                                <img id="sellerImage" src="" alt="Seller">
+                            </div>
+                            <div class="seller-details">
+                                <h4 id="sellerName">Loading...</h4>
+                                <div class="seller-rating">
+                                    <span class="rating-stars" id="sellerRating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-text" id="sellerRatingText">4.5 (23 reviews)</span>
+                                </div>
+                                <div class="seller-member-since">
+                                    <i class="fas fa-calendar-check"></i> Member since <span id="memberSince">2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="seller-stats">
+                            <div class="stat-item">
+                                <div class="stat-value" id="sellerAdsCount">0</div>
+                                <div class="stat-label">Active Ads</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="sellerResponseRate">0%</div>
+                                <div class="stat-label">Response Rate</div>
+                            </div>
+                        </div>
+                        <button class="btn-view-profile" id="viewProfileBtn">
+                            <i class="fas fa-user"></i> View Full Profile
+                        </button>
+                    </div>
+
+                    <!-- Ad Details Card -->
+                    <div class="sidebar-card details-card">
+                        <h3><i class="fas fa-info-circle"></i> Ad Details</h3>
+                        <div class="details-list" id="adDetailsList">
+                            <!-- Details loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Location Map Card -->
+                    <div class="sidebar-card location-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                        <div class="location-map">
+                            <div class="map-placeholder" id="locationMap">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p id="mapLocation">Loading location...</p>
+                            </div>
+                        </div>
+                        <div class="location-info" id="locationInfo">
+                            <i class="fas fa-location-arrow"></i>
+                            <span>Loading...</span>
+                        </div>
+                    </div>
+
+                    <!-- Share This Ad -->
+                    <div class="sidebar-card share-card">
+                        <h3><i class="fas fa-share-nodes"></i> Share This Ad</h3>
+                        <div class="share-buttons">
+                            <a href="#" class="share-btn facebook" title="Share on Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="share-btn twitter" title="Share on Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="share-btn whatsapp" title="Share on WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="share-btn linkedin" title="Share on LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="share-btn email" title="Share via Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <button class="share-btn copy-link" id="copyLinkBtn" title="Copy Link">
+                                <i class="fas fa-link"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RELATED ADS ==================== -->
+    <section class="related-ads-section">
+        <div class="container">
+            <h2 class="section-title">Related <span>Ads</span></h2>
+            <p class="section-subtitle">You might also be interested in these ads</p>
+            <div class="ads-grid" id="relatedAdsContainer">
+                <!-- Related ads loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RECENTLY VIEWED ==================== -->
+    <section class="recently-viewed-section">
+        <div class="container">
+            <h2 class="section-title">Recently <span>Viewed</span></h2>
+            <div class="ads-grid" id="recentlyViewedContainer">
+                <!-- Recently viewed loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-ad"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                <span>Classi</span><span>Find</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            The ultimate classified ads platform where buyers and sellers connect. 
+                            Find anything you need or sell what you have - completely free!
+                        </p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="ads.html"><i class="fas fa-chevron-right"></i> All Ads</a></li>
+                            <li><a href="post-ad.html"><i class="fas fa-chevron-right"></i> Post an Ad</a></li>
+                            <li><a href="profile.html"><i class="fas fa-chevron-right"></i> My Profile</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Categories</h3>
+                        <ul class="footer-links">
+                            <li><a href="ads.html?category=cars"><i class="fas fa-chevron-right"></i> Cars & Vehicles</a></li>
+                            <li><a href="ads.html?category=property"><i class="fas fa-chevron-right"></i> Property & Real Estate</a></li>
+                            <li><a href="ads.html?category=jobs"><i class="fas fa-chevron-right"></i> Jobs & Careers</a></li>
+                            <li><a href="ads.html?category=electronics"><i class="fas fa-chevron-right"></i> Electronics</a></li>
+                            <li><a href="ads.html?category=furniture"><i class="fas fa-chevron-right"></i> Furniture</a></li>
+                            <li><a href="ads.html?category=services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business Avenue, New York, NY 10001</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> support@classifind.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                        </ul>
+                        
+                        <div class="footer-newsletter">
+                            <div class="newsletter-title">
+                                <i class="fas fa-envelope"></i> Subscribe to Newsletter
+                            </div>
+                            <form class="newsletter-form" id="newsletterForm">
+                                <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                                <button type="submit" class="newsletter-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        &copy; 2025 <strong>ClassiFind</strong>. All rights reserved. Made with <i class="fas fa-heart"></i> for you
+                    </div>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Make Offer Modal -->
+    <div class="modal" id="offerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-hand-holding-usd"></i> Make an Offer</h3>
+                <button class="modal-close" id="closeOfferModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="offerForm">
+                    <div class="form-group">
+                        <label>Your Offer Price ($)</label>
+                        <input type="number" id="offerPrice" placeholder="Enter your offer" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="offerName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="offerPhone" placeholder="Enter your phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message (Optional)</label>
+                        <textarea id="offerMessage" rows="3" placeholder="Add a message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit-offer">
+                        <i class="fas fa-paper-plane"></i> Submit Offer
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div class="modal" id="shareModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-share-alt"></i> Share This Ad</h3>
+                <button class="modal-close" id="closeShareModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="share-link-box">
+                    <input type="text" id="shareLink" readonly>
+                    <button class="btn-copy" id="copyShareLink">
+                        <i class="fas fa-copy"></i> Copy
+                    </button>
+                </div>
+                <div class="share-options">
+                    <a href="#" class="share-option facebook"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#" class="share-option twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                    <a href="#" class="share-option whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="#" class="share-option email"><i class="fas fa-envelope"></i> Email</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/ad-detail.js"></script>
+</body>
+</html>

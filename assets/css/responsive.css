@@ -1,0 +1,318 @@
+/* ====================================
+   RESPONSIVE STYLES
+   ==================================== */
+
+/* Tablet - 992px */
+@media (max-width: 992px) {
+    /* Navigation */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        box-shadow: var(--shadow-lg);
+        z-index: 1000;
+    }
+    
+    .nav-menu.active {
+        display: block;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 0;
+    }
+    
+    .nav-list > li > a {
+        padding: 12px 20px;
+        border-bottom: 1px solid var(--gray-200);
+    }
+    
+    .mobile-menu-toggle {
+        display: block !important;
+    }
+    
+    /* Header */
+    .main-header-wrapper {
+        gap: 15px;
+    }
+    
+    .search-bar {
+        max-width: 400px;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero h1 {
+        font-size: 36px;
+    }
+    
+    .hero p {
+        font-size: 16px;
+    }
+    
+    /* Sections */
+    .section {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    /* Categories */
+    .categories-grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 20px;
+    }
+    
+    /* Ads */
+    .ads-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+}
+
+/* Mobile - 768px */
+@media (max-width: 768px) {
+    /* Top Bar */
+    .top-bar {
+        display: none;
+    }
+    
+    /* Header */
+    .main-header {
+        padding: 12px 0;
+    }
+    
+    .main-header-wrapper {
+        flex-wrap: wrap;
+    }
+    
+    .search-bar {
+        order: 3;
+        max-width: 100%;
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    .search-wrapper input {
+        padding: 10px 15px 10px 40px;
+        font-size: 13px;
+    }
+    
+    .search-wrapper button {
+        padding: 6px 16px;
+        font-size: 13px;
+    }
+    
+    .btn-post-ad span {
+        display: none;
+    }
+    
+    .btn-post-ad {
+        padding: 10px 15px;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 50px 0;
+    }
+    
+    .hero h1 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+    
+    .hero p {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .btn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+    
+    /* Sections */
+    .section {
+        padding: 40px 0;
+    }
+    
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+    
+    /* Categories */
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    
+    .category-card {
+        padding: 20px 15px;
+    }
+    
+    .category-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .category-icon i {
+        font-size: 24px;
+    }
+    
+    .category-card h3 {
+        font-size: 16px;
+    }
+    
+    /* Ads */
+    .ads-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .ad-img {
+        height: 180px;
+    }
+    
+    /* Filters */
+    .filters {
+        padding: 15px 0;
+    }
+    
+    .filters-wrapper {
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        padding: 6px 14px;
+        font-size: 12px;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 30px 0;
+        margin-top: 30px;
+    }
+}
+
+/* Small Mobile - 480px */
+@media (max-width: 480px) {
+    /* Container */
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Header */
+    .logo a {
+        font-size: 20px;
+    }
+    
+    .logo a i {
+        font-size: 24px;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 40px 0;
+    }
+    
+    .hero h1 {
+        font-size: 24px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 13px;
+        display: block;
+        margin: 10px auto;
+        max-width: 200px;
+    }
+    
+    /* Sections */
+    .section {
+        padding: 30px 0;
+    }
+    
+    .section-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    
+    /* Categories */
+    .categories-grid {
+        gap: 10px;
+    }
+    
+    .category-card {
+        padding: 15px 10px;
+    }
+    
+    .category-icon {
+        width: 45px;
+        height: 45px;
+        margin-bottom: 10px;
+    }
+    
+    .category-icon i {
+        font-size: 20px;
+    }
+    
+    .category-card h3 {
+        font-size: 14px;
+    }
+    
+    .category-card p {
+        font-size: 12px;
+    }
+    
+    /* Ads */
+    .ad-content {
+        padding: 15px;
+    }
+    
+    .ad-title {
+        font-size: 16px;
+    }
+    
+    .ad-price {
+        font-size: 18px;
+    }
+    
+    /* Filters */
+    .filters-wrapper {
+        gap: 6px;
+    }
+    
+    .filter-btn {
+        padding: 5px 12px;
+        font-size: 11px;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 25px 0;
+        margin-top: 25px;
+    }
+    
+    footer div {
+        gap: 15px;
+    }
+    
+    footer a {
+        font-size: 13px;
+    }
+}

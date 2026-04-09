@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassiFind | My Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/header.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/footer.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/profile.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-wrapper">
+                <div class="contact-info">
+                    <a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (555) 123-4567</a>
+                    <a href="mailto:info@classifind.com"><i class="fas fa-envelope"></i> info@classifind.com</a>
+                </div>
+                <div class="user-links">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-header">
+        <div class="container">
+            <div class="main-header-wrapper">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fas fa-ad"></i>
+                        <span>Classi<span>Find</span></span>
+                    </a>
+                </div> 
+                <div class="search-bar">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search for cars, properties, jobs...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Post Ad</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i> 
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="ads.html"><i class="fas fa-list"></i> All Ads</a></li>
+                <li><a href="categories.html"><i class="fas fa-th-large"></i> Categories</a></li>
+                <li><a href="profile.html" class="active"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==================== PROFILE HERO ==================== -->
+    <section class="profile-hero">
+        <div class="container">
+            <div class="profile-hero-content">
+                <div class="profile-avatar-section">
+                    <div class="avatar-wrapper">
+                        <img src="https://placehold.co/200/0d6efd/white?text=JD" alt="User Avatar" id="profileAvatar">
+                        <button class="change-avatar-btn" id="changeAvatarBtn">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                    <input type="file" id="avatarInput" accept="image/*" style="display: none;">
+                    <h2 class="profile-name" id="profileName">John Doe</h2>
+                    <p class="profile-email" id="profileEmail">john.doe@example.com</p>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-ad"></i>
+                            <div class="stat-info">
+                                <span class="stat-value" id="totalAds">12</span>
+                                <span class="stat-label">Total Ads</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-eye"></i>
+                            <div class="stat-info">
+                                <span class="stat-value" id="totalViews">1,245</span>
+                                <span class="stat-label">Total Views</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-heart"></i>
+                            <div class="stat-info">
+                                <span class="stat-value" id="totalFavorites">48</span>
+                                <span class="stat-label">Favorites</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROFILE CONTENT ==================== -->
+    <section class="profile-section">
+        <div class="container">
+            <div class="profile-layout">
+                
+                <!-- Sidebar -->
+                <aside class="profile-sidebar">
+                    <div class="sidebar-menu">
+                        <button class="sidebar-menu-item active" data-tab="dashboard">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </button>
+                        <button class="sidebar-menu-item" data-tab="my-ads">
+                            <i class="fas fa-list-alt"></i>
+                            <span>My Ads</span>
+                        </button>
+                        <button class="sidebar-menu-item" data-tab="favorites">
+                            <i class="fas fa-heart"></i>
+                            <span>Favorites</span>
+                        </button>
+                        <button class="sidebar-menu-item" data-tab="messages">
+                            <i class="fas fa-envelope"></i>
+                            <span>Messages</span>
+                            <span class="badge">3</span>
+                        </button>
+                        <button class="sidebar-menu-item" data-tab="settings">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </button>
+                        <button class="sidebar-menu-item" data-tab="security">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security</span>
+                        </button>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="quick-actions-card">
+                        <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                        <a href="post-ad.html" class="quick-action-btn primary">
+                            <i class="fas fa-plus"></i> Post New Ad
+                        </a>
+                        <a href="ads.html" class="quick-action-btn secondary">
+                            <i class="fas fa-search"></i> Browse Ads
+                        </a>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="profile-content">
+                    
+                    <!-- TAB: Dashboard -->
+                    <div class="profile-tab active" id="dashboard-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-chart-line"></i> Dashboard</h1>
+                            <p>Welcome back, John! Here's your account overview.</p>
+                        </div>
+
+                        <div class="dashboard-grid">
+                            <!-- Recent Activity -->
+                            <div class="dashboard-card">
+                                <h2><i class="fas fa-clock"></i> Recent Activity</h2>
+                                <div class="activity-list" id="activityList">
+                                    <!-- Loaded by JS -->
+                                </div>
+                            </div>
+
+                            <!-- Performance Stats -->
+                            <div class="dashboard-card">
+                                <h2><i class="fas fa-chart-bar"></i> Ad Performance</h2>
+                                <div class="performance-stats" id="performanceStats">
+                                    <!-- Loaded by JS -->
+                                </div>
+                            </div>
+
+                            <!-- Quick Stats -->
+                            <div class="dashboard-card full-width">
+                                <h2><i class="fas fa-star"></i> Account Highlights</h2>
+                                <div class="highlights-grid">
+                                    <div class="highlight-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <div class="highlight-info">
+                                            <h3>Verified Account</h3>
+                                            <p>Your email and phone are verified</p>
+                                        </div>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-trophy"></i>
+                                        <div class="highlight-info">
+                                            <h3>Top Seller</h3>
+                                            <p>You're in the top 10% of sellers</p>
+                                        </div>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-calendar-check"></i>
+                                        <div class="highlight-info">
+                                            <h3>Member Since</h3>
+                                            <p>January 15, 2024</p>
+                                        </div>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-star"></i>
+                                        <div class="highlight-info">
+                                            <h3>Rating</h3>
+                                            <p>4.8/5.0 from 32 reviews</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: My Ads -->
+                    <div class="profile-tab" id="my-ads-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-list-alt"></i> My Ads</h1>
+                            <p>Manage all your posted advertisements</p>
+                        </div>
+
+                        <div class="ads-filter-bar">
+                            <button class="filter-btn active" data-status="all">All (12)</button>
+                            <button class="filter-btn" data-status="active">Active (8)</button>
+                            <button class="filter-btn" data-status="pending">Pending (2)</button>
+                            <button class="filter-btn" data-status="sold">Sold (2)</button>
+                        </div>
+
+                        <div class="my-ads-list" id="myAdsList">
+                            <!-- Loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- TAB: Favorites -->
+                    <div class="profile-tab" id="favorites-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-heart"></i> My Favorites</h1>
+                            <p>Ads you've saved for later</p>
+                        </div>
+
+                        <div class="favorites-grid" id="favoritesGrid">
+                            <!-- Loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- TAB: Messages -->
+                    <div class="profile-tab" id="messages-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-envelope"></i> Messages</h1>
+                            <p>Communicate with buyers and sellers</p>
+                        </div>
+
+                        <div class="messages-container">
+                            <div class="message-threads" id="messageThreads">
+                                <!-- Loaded by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: Settings -->
+                    <div class="profile-tab" id="settings-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-cog"></i> Account Settings</h1>
+                            <p>Update your profile information and preferences</p>
+                        </div>
+
+                        <form id="settingsForm" class="settings-form">
+                            <div class="settings-card">
+                                <h2><i class="fas fa-user-edit"></i> Personal Information</h2>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName">
+                                            <i class="fas fa-user"></i> First Name *
+                                        </label>
+                                        <input type="text" id="firstName" value="John" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="lastName">
+                                            <i class="fas fa-user"></i> Last Name *
+                                        </label>
+                                        <input type="text" id="lastName" value="Doe" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="displayName">
+                                        <i class="fas fa-id-badge"></i> Display Name
+                                    </label>
+                                    <input type="text" id="displayName" value="John Doe">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="bio">
+                                        <i class="fas fa-align-left"></i> Bio
+                                    </label>
+                                    <textarea id="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="settings-card">
+                                <h2><i class="fas fa-phone"></i> Contact Information</h2>
+                                
+                                <div class="form-group">
+                                    <label for="email">
+                                        <i class="fas fa-envelope"></i> Email *
+                                    </label>
+                                    <input type="email" id="email" value="john.doe@example.com" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">
+                                        <i class="fas fa-phone"></i> Phone Number *
+                                    </label>
+                                    <input type="tel" id="phone" value="+1 (555) 123-4567" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="location">
+                                        <i class="fas fa-map-marker-alt"></i> Location
+                                    </label>
+                                    <input type="text" id="location" value="Los Angeles, CA">
+                                </div>
+                            </div>
+
+                            <div class="settings-card">
+                                <h2><i class="fas fa-bell"></i> Notifications</h2>
+                                
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="notifyEmail" checked>
+                                        <span class="checkmark"></span>
+                                        Email notifications for new messages
+                                    </label>
+                                </div>
+
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="notifySms">
+                                        <span class="checkmark"></span>
+                                        SMS notifications for urgent updates
+                                    </label>
+                                </div>
+
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="notifyNewsletter" checked>
+                                        <span class="checkmark"></span>
+                                        Newsletter and promotional emails
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn-save">
+                                    <i class="fas fa-save"></i> Save Changes
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- TAB: Security -->
+                    <div class="profile-tab" id="security-tab">
+                        <div class="tab-header">
+                            <h1><i class="fas fa-shield-alt"></i> Security Settings</h1>
+                            <p>Manage your password and account security</p>
+                        </div>
+
+                        <div class="security-card">
+                            <h2><i class="fas fa-key"></i> Change Password</h2>
+                            <form id="passwordForm" class="password-form">
+                                <div class="form-group">
+                                    <label for="currentPassword">
+                                        <i class="fas fa-lock"></i> Current Password *
+                                    </label>
+                                    <input type="password" id="currentPassword" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('currentPassword')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="newPassword">
+                                        <i class="fas fa-key"></i> New Password *
+                                    </label>
+                                    <input type="password" id="newPassword" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('newPassword')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <div class="password-strength" id="passwordStrength">
+                                        <div class="strength-bar"></div>
+                                        <span class="strength-text"></span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="confirmPassword">
+                                        <i class="fas fa-lock"></i> Confirm New Password *
+                                    </label>
+                                    <input type="password" id="confirmPassword" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('confirmPassword')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-update-password">
+                                        <i class="fas fa-sync-alt"></i> Update Password
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="security-card">
+                            <h2><i class="fas fa-history"></i> Login History</h2>
+                            <div class="login-history" id="loginHistory">
+                                <!-- Loaded by JS -->
+                            </div>
+                        </div>
+
+                        <div class="security-card danger">
+                            <h2><i class="fas fa-exclamation-triangle"></i> Danger Zone</h2>
+                            <div class="danger-actions">
+                                <button class="btn-danger-outline" id="deactivateAccount">
+                                    <i class="fas fa-user-slash"></i> Deactivate Account
+                                </button>
+                                <button class="btn-danger" id="deleteAccount">
+                                    <i class="fas fa-trash"></i> Delete Account
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-ad"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                <span>Classi</span><span>Find</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            The ultimate classified ads platform where buyers and sellers connect. 
+                            Find anything you need or sell what you have - completely free!
+                        </p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="ads.html"><i class="fas fa-chevron-right"></i> All Ads</a></li>
+                            <li><a href="post-ad.html"><i class="fas fa-chevron-right"></i> Post an Ad</a></li>
+                            <li><a href="profile.html"><i class="fas fa-chevron-right"></i> My Profile</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Categories</h3>
+                        <ul class="footer-links">
+                            <li><a href="ads.html?category=cars"><i class="fas fa-chevron-right"></i> Cars & Vehicles</a></li>
+                            <li><a href="ads.html?category=property"><i class="fas fa-chevron-right"></i> Property & Real Estate</a></li>
+                            <li><a href="ads.html?category=jobs"><i class="fas fa-chevron-right"></i> Jobs & Careers</a></li>
+                            <li><a href="ads.html?category=electronics"><i class="fas fa-chevron-right"></i> Electronics</a></li>
+                            <li><a href="ads.html?category=furniture"><i class="fas fa-chevron-right"></i> Furniture</a></li>
+                            <li><a href="ads.html?category=services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business Avenue, New York, NY 10001</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> support@classifind.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        &copy; 2025 <strong>ClassiFind</strong>. All rights reserved. Made with <i class="fas fa-heart"></i> for you
+                    </div>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/profile.js"></script>
+</body>
+</html>

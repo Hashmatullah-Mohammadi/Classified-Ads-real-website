@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClassiFind | Classified Ads</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/variables.css?v=2" />
+    <link rel="stylesheet" href="assets/css/header.css?v=2" />
+    <link rel="stylesheet" href="assets/css/style.css?v=2" />
+    <link rel="stylesheet" href="assets/css/footer.css?v=2" />
+    <link rel="stylesheet" href="assets/css/responsive.css?v=2" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-wrapper">
+          <div class="contact-info">
+            <a href="tel:+1234567890"
+              ><i class="fas fa-phone"></i> +1 (555) 123-4567</a
+            >
+            <a href="mailto:info@classifind.com"
+              ><i class="fas fa-envelope"></i> info@classifind.com</a
+            >
+          </div>
+          <div class="user-links">
+            <a href="./login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+            <a href="./register.html"
+              ><i class="fas fa-user-plus"></i> Register</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="container">
+        <div class="main-header-wrapper">
+          <div class="logo">
+            <a href="index.html">
+              <i class="fas fa-ad"></i>
+              <span>Classi<span>Find</span></span>
+            </a>
+          </div>
+          <div class="search-bar">
+            <div class="search-wrapper">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for cars, properties, jobs..."
+              />
+              <button id="searchBtn">Search</button>
+            </div>
+          </div>
+          <a href="./post-ad.html" class="btn-post-ad">
+            <i class="fas fa-plus-circle"></i>
+            <span>Post Ad</span>
+          </a>
+          <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-menu" id="navMenu">
+      <div class="container">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="active"
+              ><i class="fas fa-home"></i> Home</a
+            >
+          </li>
+          <li>
+            <a href="./ads.html"><i class="fas fa-list"></i> All Ads</a>
+          </li>
+          <li>
+            <a href="./categories.html"
+              ><i class="fas fa-th-large"></i> Categories</a
+            >
+          </li>
+          <li>
+            <a href="./profile.html"><i class="fas fa-user"></i> Profile</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>Find Anything, Anywhere</h1>
+        <p>
+          Millions of classified ads in Cars, Properties, Jobs, Electronics and
+          more
+        </p>
+        <a href="./ads.html" class="btn btn-white">Browse Ads</a>
+        <a href="./post-ad.html" class="btn btn-outline-white">Post Free Ad</a>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Browse by <span>Category</span></h2>
+        <div class="categories-grid" id="categoriesContainer">
+          <a href="./ads.html?category=cars" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-car"></i>
+            </div>
+            <h3>Cars</h3>
+            <p>45 ads</p>
+          </a>
+          <a href="./ads.html?category=property" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-building"></i>
+            </div>
+            <h3>Property</h3>
+            <p>32 ads</p>
+          </a>
+          <a href="./ads.html?category=jobs" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h3>Jobs</h3>
+            <p>28 ads</p>
+          </a>
+          <a href="./ads.html?category=electronics" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Electronics</h3>
+            <p>56 ads</p>
+          </a>
+          <a href="./ads.html?category=furniture" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-couch"></i>
+            </div>
+            <h3>Furniture</h3>
+            <p>23 ads</p>
+          </a>
+          <a href="./ads.html?category=services" class="category-card">
+            <div class="category-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Services</h3>
+            <p>19 ads</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: FEATURED ADS ==================== -->
+    <section class="featured-section-advanced">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="header-left">
+            <span class="section-badge">
+              <i class="fas fa-crown"></i> Premium
+            </span>
+            <h2 class="section-title-modern">Featured <span>Ads</span></h2>
+            <p class="section-subtitle-modern">
+              Hand-picked listings just for you
+            </p>
+          </div>
+          <a href="./ads.html?featured=true" class="btn-view-all">
+            View All Ads <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Featured Ad 1: Toyota -->
+          <div class="featured-card-modern">
+            <div class="card-image-wrapper">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLpXz-r51Cf9bb3nySHGuPKuhieCWdoVMJDg&s"
+                alt="Toyota Camry 2022"
+              />
+              <div class="card-overlay">
+                <div class="quick-actions">
+                  <button class="action-btn" title="Add to Favorites">
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button class="action-btn" title="Share">
+                    <i class="fas fa-share-alt"></i>
+                  </button>
+                  <button class="action-btn" title="Compare">
+                    <i class="fas fa-exchange-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="featured-badge-modern">
+                <i class="fas fa-star"></i> Featured
+              </div>
+              <div class="price-tag">$28,500</div>
+            </div>
+            <div class="card-content-modern">
+              <div class="card-category">
+                <i class="fas fa-car"></i> Vehicles
+              </div>
+              <h3 class="card-title">Toyota Camry 2022</h3>
+              <div class="card-location">
+                <i class="fas fa-map-marker-alt"></i> Los Angeles, CA
+              </div>
+              <div class="card-meta">
+                <span class="meta-item"
+                  ><i class="fas fa-calendar"></i> 2 days ago</span
+                >
+                <span class="meta-item"
+                  ><i class="fas fa-eye"></i> 245 views</span
+                >
+              </div>
+              <a href="./ad-detail.html?id=1" class="card-btn">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Featured Ad 2: Job -->
+          <div class="featured-card-modern">
+            <div class="card-image-wrapper">
+              <img
+                src="https://www.ziprecruiter.com/svc/fotomat/public-ziprecruiter/cms/1139938816RemoteSeniorSoftwareEngineer.jpg=ws1280x960"
+                alt="Senior Software Engineer"
+              />
+              <div class="card-overlay">
+                <div class="quick-actions">
+                  <button class="action-btn" title="Add to Favorites">
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button class="action-btn" title="Share">
+                    <i class="fas fa-share-alt"></i>
+                  </button>
+                  <button class="action-btn" title="Compare">
+                    <i class="fas fa-exchange-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="featured-badge-modern">
+                <i class="fas fa-star"></i> Featured
+              </div>
+              <div class="price-tag">$120,000/yr</div>
+            </div>
+            <div class="card-content-modern">
+              <div class="card-category">
+                <i class="fas fa-briefcase"></i> Jobs
+              </div>
+              <h3 class="card-title">Senior Software Engineer</h3>
+              <div class="card-location">
+                <i class="fas fa-map-marker-alt"></i> Remote
+              </div>
+              <div class="card-meta">
+                <span class="meta-item"
+                  ><i class="fas fa-calendar"></i> 3 days ago</span
+                >
+                <span class="meta-item"
+                  ><i class="fas fa-eye"></i> 512 views</span
+                >
+              </div>
+              <a href="./ad-detail.html?id=3" class="card-btn">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Featured Ad 3: Sofa -->
+          <div class="featured-card-modern">
+            <div class="card-image-wrapper">
+              <img
+                src="https://leathergallery.co.za/cdn/shop/files/tobago-3-2-1-leather-sofa-suite-grey-661_2000x.jpg?v=1761834582"
+                alt="Modern Leather Sofa"
+              />
+              <div class="card-overlay">
+                <div class="quick-actions">
+                  <button class="action-btn" title="Add to Favorites">
+                    <i class="far fa-heart"></i>
+                  </button>
+                  <button class="action-btn" title="Share">
+                    <i class="fas fa-share-alt"></i>
+                  </button>
+                  <button class="action-btn" title="Compare">
+                    <i class="fas fa-exchange-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="featured-badge-modern">
+                <i class="fas fa-star"></i> Featured
+              </div>
+              <div class="price-tag">$850</div>
+            </div>
+            <div class="card-content-modern">
+              <div class="card-category">
+                <i class="fas fa-couch"></i> Furniture
+              </div>
+              <h3 class="card-title">Modern Leather Sofa</h3>
+              <div class="card-location">
+                <i class="fas fa-map-marker-alt"></i> Chicago, IL
+              </div>
+              <div class="card-meta">
+                <span class="meta-item"
+                  ><i class="fas fa-calendar"></i> 4 days ago</span
+                >
+                <span class="meta-item"
+                  ><i class="fas fa-eye"></i> 189 views</span
+                >
+              </div>
+              <a href="./ad-detail.html?id=5" class="card-btn">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: LATEST ADS ==================== -->
+    <section class="latest-section-advanced">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="header-left">
+            <span class="section-badge badge-blue">
+              <i class="fas fa-clock"></i> New
+            </span>
+            <h2 class="section-title-modern">Latest <span>Listings</span></h2>
+            <p class="section-subtitle-modern">Fresh ads added today</p>
+          </div>
+          <a href="./ads.html" class="btn-view-all">
+            Browse All <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="latest-grid">
+          <!-- Latest Ad 1: Toyota -->
+          <div class="latest-card">
+            <div class="latest-image">
+              <img
+                src="https://s3.amazonaws.com/cka-dash/137-1021-WTS230/mainimage.jpg"
+                alt="Toyota Camry 2022"
+              />
+              <div class="latest-badge">New</div>
+            </div>
+            <div class="latest-content">
+              <div class="latest-header">
+                <div class="latest-price">$28,500</div>
+                <button class="favorite-btn">
+                  <i class="far fa-heart"></i>
+                </button>
+              </div>
+              <h3 class="latest-title">Toyota Camry 2022</h3>
+              <div class="latest-location">
+                <i class="fas fa-map-marker-alt"></i> Los Angeles, CA
+              </div>
+              <div class="latest-footer">
+                <span class="latest-time"
+                  ><i class="fas fa-clock"></i> 2 hours ago</span
+                >
+                <a href="ad-detail.html?id=1" class="latest-link">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latest Ad 2: Apartment -->
+          <div class="latest-card">
+            <div class="latest-image">
+              <img
+                src="https://plans.dnstructures.com/wp-content/uploads/2025/04/TOFL26-2.jpg"
+                alt="Modern 2BR Apartment"
+              />
+              <div class="latest-badge">New</div>
+            </div>
+            <div class="latest-content">
+              <div class="latest-header">
+                <div class="latest-price">$450,000</div>
+                <button class="favorite-btn">
+                  <i class="far fa-heart"></i>
+                </button>
+              </div>
+              <h3 class="latest-title">Modern 2BR Apartment</h3>
+              <div class="latest-location">
+                <i class="fas fa-map-marker-alt"></i> New York, NY
+              </div>
+              <div class="latest-footer">
+                <span class="latest-time"
+                  ><i class="fas fa-clock"></i> 5 hours ago</span
+                >
+                <a href="./ad-detail.html?id=2" class="latest-link">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latest Ad 3: Job -->
+          <div class="latest-card">
+            <div class="latest-image">
+              <img
+                src="https://huongnghiepsongan.com/wp-content/uploads/2024/09/Senior-Software-Engineer-1.png"
+                alt="Senior Software Engineer"
+              />
+              <div class="latest-badge">New</div>
+            </div>
+            <div class="latest-content">
+              <div class="latest-header">
+                <div class="latest-price">$120,000/yr</div>
+                <button class="favorite-btn">
+                  <i class="far fa-heart"></i>
+                </button>
+              </div>
+              <h3 class="latest-title">Senior Software Engineer</h3>
+              <div class="latest-location">
+                <i class="fas fa-map-marker-alt"></i> Remote
+              </div>
+              <div class="latest-footer">
+                <span class="latest-time"
+                  ><i class="fas fa-clock"></i> 1 day ago</span
+                >
+                <a href="./ad-detail.html?id=3" class="latest-link">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latest Ad 4: iPhone -->
+          <div class="latest-card">
+            <div class="latest-image">
+              <img
+                src="https://sm.mashable.com/t/mashable_sea/review/a/apple-ipho/apple-iphone-15-pro-and-pro-max-review-close-to-perfection_c9mq.1248.jpg"
+                alt="iPhone 15 Pro Max"
+              />
+              <div class="latest-badge">New</div>
+            </div>
+            <div class="latest-content">
+              <div class="latest-header">
+                <div class="latest-price">$1,100</div>
+                <button class="favorite-btn">
+                  <i class="far fa-heart"></i>
+                </button>
+              </div>
+              <h3 class="latest-title">iPhone 15 Pro Max</h3>
+              <div class="latest-location">
+                <i class="fas fa-map-marker-alt"></i> Miami, FL
+              </div>
+              <div class="latest-footer">
+                <span class="latest-time"
+                  ><i class="fas fa-clock"></i> 1 day ago</span
+                >
+                <a href="./ad-detail.html?id=4" class="latest-link">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: HOW IT WORKS ==================== -->
+    <section class="how-it-works-section">
+      <div class="container">
+        <h2 class="section-title">How <span>It Works</span></h2>
+        <p class="section-subtitle">
+          Simple steps to post your ad and start selling
+        </p>
+        <div class="steps-grid" id="howItWorksContainer">
+          <!-- Step 1 -->
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <i class="fas fa-pen-alt"></i>
+            </div>
+            <h3>Create an Account</h3>
+            <p>
+              Sign up for free and join our community of buyers and sellers.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <i class="fas fa-plus-circle"></i>
+            </div>
+            <h3>Post Your Ad</h3>
+            <p>Fill in the details, add photos, and publish your listing.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3>Connect & Sell</h3>
+            <p>Receive inquiries and complete your transaction safely.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION: TESTIMONIALS ==================== -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title">What Our <span>Users Say</span></h2>
+        <p class="section-subtitle">Trusted by thousands of happy customers</p>
+        <div class="testimonials-grid" id="testimonialsContainer">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://placehold.co/100/0d6efd/white?text=JS"
+                alt="John Smith"
+              />
+            </div>
+            <h3>John Smith</h3>
+            <div class="testimonial-position">Car Buyer</div>
+            <div class="testimonial-comment">
+              <i
+                class="fas fa-quote-left"
+                style="
+                  color: var(--primary-color);
+                  opacity: 0.5;
+                  margin-right: 5px;
+                "
+              ></i>
+              Found my dream car within a week! The platform is super easy to
+              use. Highly recommended!
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://placehold.co/100/198754/white?text=SJ"
+                alt="Sarah Johnson"
+              />
+            </div>
+            <h3>Sarah Johnson</h3>
+            <div class="testimonial-position">Property Seller</div>
+            <div class="testimonial-comment">
+              <i
+                class="fas fa-quote-left"
+                style="
+                  color: var(--primary-color);
+                  opacity: 0.5;
+                  margin-right: 5px;
+                "
+              ></i>
+              Sold my apartment in just 3 days. Great experience with
+              ClassiFind!
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-image">
+              <img
+                src="https://placehold.co/100/ffc107/black?text=MW"
+                alt="Mike Wilson"
+              />
+            </div>
+            <h3>Mike Wilson</h3>
+            <div class="testimonial-position">Electronics Seller</div>
+            <div class="testimonial-comment">
+              <i
+                class="fas fa-quote-left"
+                style="
+                  color: var(--primary-color);
+                  opacity: 0.5;
+                  margin-right: 5px;
+                "
+              ></i>
+              Best classified ads platform. Got many inquiries for my products.
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- ==================== ADVANCED FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="container">
+          <div class="footer-grid">
+            <!-- Column 1: Logo & About -->
+            <div class="footer-col">
+              <div class="footer-logo">
+                <div class="footer-logo-icon">
+                  <i class="fas fa-ad"></i>
+                </div>
+                <div class="footer-logo-text">
+                  <span>Classi</span><span>Find</span>
+                </div>
+              </div>
+              <p class="footer-about">
+                The ultimate classified ads platform where buyers and sellers
+                connect. Find anything you need or sell what you have -
+                completely free!
+              </p>
+              <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+              <h3>Quick Links</h3>
+              <ul class="footer-links">
+                <li>
+                  <a href="index.html"
+                    ><i class="fas fa-chevron-right"></i> Home</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html"
+                    ><i class="fas fa-chevron-right"></i> All Ads</a
+                  >
+                </li>
+                <li>
+                  <a href="./post-ad.html"
+                    ><i class="fas fa-chevron-right"></i> Post an Ad</a
+                  >
+                </li>
+                <li>
+                  <a href="./profile.html"
+                    ><i class="fas fa-chevron-right"></i> My Profile</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="fas fa-chevron-right"></i> How It Works</a
+                  >
+                </li>
+                <li>
+                  <a href="#"><i class="fas fa-chevron-right"></i> FAQ</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Categories -->
+            <div class="footer-col">
+              <h3>Categories</h3>
+              <ul class="footer-links">
+                <li>
+                  <a href="./ads.html?category=cars"
+                    ><i class="fas fa-chevron-right"></i> Cars & Vehicles</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html?category=property"
+                    ><i class="fas fa-chevron-right"></i> Property & Real
+                    Estate</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html?category=jobs"
+                    ><i class="fas fa-chevron-right"></i> Jobs & Careers</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html?category=electronics"
+                    ><i class="fas fa-chevron-right"></i> Electronics</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html?category=furniture"
+                    ><i class="fas fa-chevron-right"></i> Furniture</a
+                  >
+                </li>
+                <li>
+                  <a href="./ads.html?category=services"
+                    ><i class="fas fa-chevron-right"></i> Services</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Contact & Newsletter -->
+            <div class="footer-col">
+              <h3>Contact Info</h3>
+              <ul class="footer-contact">
+                <li>
+                  <i class="fas fa-map-marker-alt"></i> 123 Business Avenue, New
+                  York, NY 10001
+                </li>
+                <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                <li><i class="fas fa-envelope"></i> support@classifind.com</li>
+                <li>
+                  <i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM
+                </li>
+              </ul>
+
+              <div class="footer-newsletter">
+                <div class="newsletter-title">
+                  <i class="fas fa-envelope"></i> Subscribe to Newsletter
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                  <input
+                    type="email"
+                    class="newsletter-input"
+                    placeholder="Your email address"
+                    required
+                  />
+                  <button type="submit" class="newsletter-btn">
+                    <i class="fas fa-paper-plane"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <div class="copyright">
+              &copy; 2025 <strong>ClassiFind</strong>. All rights reserved. Made
+              with <i class="fas fa-heart"></i> for you
+            </div>
+            <div class="footer-bottom-links">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Cookie Policy</a>
+              <a href="#">Support</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+      // Back to Top Button functionality
+      const backToTop = document.getElementById("backToTop");
+      if (backToTop) {
+        window.addEventListener("scroll", () => {
+          if (window.scrollY > 300) {
+            backToTop.classList.add("show");
+          } else {
+            backToTop.classList.remove("show");
+          }
+        });
+
+        backToTop.addEventListener("click", (e) => {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // Newsletter Form
+      const newsletterForm = document.getElementById("newsletterForm");
+      if (newsletterForm) {
+        newsletterForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const input = newsletterForm.querySelector(".newsletter-input");
+          if (input.value) {
+            alert("Thank you for subscribing! 🎉");
+            input.value = "";
+          }
+        });
+      }
+    </script>
+    <script src="assets/js/main.js?v=2"></script>
+  </body>
+</html>

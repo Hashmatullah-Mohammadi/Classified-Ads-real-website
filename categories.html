@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassiFind | Browse Categories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/categories.css">
+</head>
+<body>
+    
+    <!-- ==================== HEADER ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-wrapper">
+                <div class="contact-info">
+                    <a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (555) 123-4567</a>
+                    <a href="mailto:info@classifind.com"><i class="fas fa-envelope"></i> info@classifind.com</a>
+                </div>
+                <div class="user-links">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-header">
+        <div class="container">
+            <div class="main-header-wrapper">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fas fa-ad"></i>
+                        <span>Classi<span>Find</span></span>
+                    </a>
+                </div> 
+                <div class="search-bar">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search for cars, properties, jobs...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+                </div>
+                <a href="post-ad.html" class="btn-post-ad">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Post Ad</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i> 
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="nav-menu" id="navMenu">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="ads.html"><i class="fas fa-list"></i> All Ads</a></li>
+                <li><a href="categories.html" class="active"><i class="fas fa-th-large"></i> Categories</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==================== SECTION 1: HERO ==================== -->
+    <section class="categories-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <i class="fas fa-th-large"></i>
+                    Browse All Categories
+                </h1>
+                <p class="hero-subtitle">Explore thousands of ads organized by category</p>
+                <div class="hero-stats">
+                    <div class="stat-badge">
+                        <i class="fas fa-folder"></i>
+                        <span>6 Categories</span>
+                    </div>
+                    <div class="stat-badge">
+                        <i class="fas fa-ad"></i>
+                        <span>200+ Active Ads</span>
+                    </div>
+                    <div class="stat-badge">
+                        <i class="fas fa-users"></i>
+                        <span>1000+ Users</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 2: MAIN CATEGORIES ==================== -->
+    <section class="main-categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Main <span>Categories</span></h2>
+                <p class="section-subtitle">Find what you're looking for in our popular categories</p>
+            </div>
+            
+            <div class="categories-grid-large" id="mainCategoriesGrid">
+                <!-- Categories loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 3: SUBCATEGORIES ==================== -->
+    <section class="subcategories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore <span>Subcategories</span></h2>
+                <p class="section-subtitle">Drill down to find exactly what you need</p>
+            </div>
+
+            <div class="subcategory-tabs" id="subcategoryTabs">
+                <!-- Tabs loaded by JS -->
+            </div>
+
+            <div class="subcategory-content" id="subcategoryContent">
+                <!-- Subcategories loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 4: FEATURED ADS BY CATEGORY ==================== -->
+    <section class="featured-by-category-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Ads <span>by Category</span></h2>
+                <p class="section-subtitle">Top listings from each category</p>
+            </div>
+
+            <div class="category-showcase" id="categoryShowcase">
+                <!-- Featured ads by category loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 5: TRENDING CATEGORIES ==================== -->
+    <section class="trending-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending <span>Categories</span></h2>
+                <p class="section-subtitle">Most popular categories this week</p>
+            </div>
+
+            <div class="trending-grid" id="trendingGrid">
+                <!-- Trending categories loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6: CALL TO ACTION ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2><i class="fas fa-rocket"></i> Ready to Post Your Ad?</h2>
+                <p>Join thousands of sellers and reach millions of potential buyers</p>
+                <div class="cta-buttons">
+                    <a href="post-ad.html" class="cta-btn primary">
+                        <i class="fas fa-plus-circle"></i>
+                        Post Free Ad
+                    </a>
+                    <a href="register.html" class="cta-btn secondary">
+                        <i class="fas fa-user-plus"></i>
+                        Create Account
+                    </a>
+                </div>
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Free</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Instant Approval</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Reach Millions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-ad"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                <span>Classi</span><span>Find</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            The ultimate classified ads platform where buyers and sellers connect. 
+                            Find anything you need or sell what you have - completely free!
+                        </p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="ads.html"><i class="fas fa-chevron-right"></i> All Ads</a></li>
+                            <li><a href="post-ad.html"><i class="fas fa-chevron-right"></i> Post an Ad</a></li>
+                            <li><a href="profile.html"><i class="fas fa-chevron-right"></i> My Profile</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Categories</h3>
+                        <ul class="footer-links">
+                            <li><a href="ads.html?category=cars"><i class="fas fa-chevron-right"></i> Cars & Vehicles</a></li>
+                            <li><a href="ads.html?category=property"><i class="fas fa-chevron-right"></i> Property & Real Estate</a></li>
+                            <li><a href="ads.html?category=jobs"><i class="fas fa-chevron-right"></i> Jobs & Careers</a></li>
+                            <li><a href="ads.html?category=electronics"><i class="fas fa-chevron-right"></i> Electronics</a></li>
+                            <li><a href="ads.html?category=furniture"><i class="fas fa-chevron-right"></i> Furniture</a></li>
+                            <li><a href="ads.html?category=services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business Avenue, New York, NY 10001</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> support@classifind.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        &copy; 2025 <strong>ClassiFind</strong>. All rights reserved. Made with <i class="fas fa-heart"></i> for you
+                    </div>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        const categories = [
+            { slug: "cars", name: "Cars & Vehicles", icon: "fa-car", count: 45 },
+            { slug: "property", name: "Property & Real Estate", icon: "fa-building", count: 32 },
+            { slug: "jobs", name: "Jobs & Careers", icon: "fa-briefcase", count: 28 },
+            { slug: "electronics", name: "Electronics", icon: "fa-mobile-alt", count: 56 },
+            { slug: "furniture", name: "Furniture", icon: "fa-couch", count: 23 },
+            { slug: "services", name: "Services", icon: "fa-tools", count: 19 }
+        ];
+        const adsData = [
+            { id: 1, title: "Toyota Camry 2022", price: 28500, location: "Los Angeles, CA", category: "cars", image: "https://placehold.co/600x400/0d6efd/white?text=Toyota", date: "2025-01-10", featured: true },
+            { id: 2, title: "Modern 2BR Apartment", price: 450000, location: "New York, NY", category: "property", image: "https://placehold.co/600x400/198754/white?text=Apartment", date: "2025-01-09", featured: false },
+            { id: 3, title: "Senior Software Engineer", price: 120000, location: "Remote", category: "jobs", image: "https://placehold.co/600x400/dc3545/white?text=Engineer", date: "2025-01-08", featured: true },
+            { id: 4, title: "iPhone 15 Pro Max", price: 1199, location: "San Francisco, CA", category: "electronics", image: "https://placehold.co/600x400/6c757d/white?text=iPhone", date: "2025-01-07", featured: false },
+            { id: 5, title: "Modern Leather Sofa", price: 850, location: "Chicago, IL", category: "furniture", image: "https://placehold.co/600x400/fd7e14/white?text=Sofa", date: "2025-01-06", featured: false },
+            { id: 6, title: "Home Cleaning Service", price: 100, location: "Houston, TX", category: "services", image: "https://placehold.co/600x400/6c757d/white?text=Cleaning", date: "2025-01-05", featured: false },
+            { id: 7, title: "Honda Civic 2021", price: 24500, location: "San Francisco, CA", category: "cars", image: "https://placehold.co/600x400/0d6efd/white?text=Honda", date: "2025-01-09", featured: false },
+            { id: 8, title: "Luxury Villa with Pool", price: 850000, location: "Beverly Hills, CA", category: "property", image: "https://placehold.co/600x400/198754/white?text=Villa", date: "2025-01-08", featured: true },
+            { id: 9, title: "Marketing Manager", price: 95000, location: "Chicago, IL", category: "jobs", image: "https://placehold.co/600x400/dc3545/white?text=Marketing", date: "2025-01-07", featured: false },
+            { id: 10, title: "Samsung Galaxy S24", price: 999, location: "Seattle, WA", category: "electronics", image: "https://placehold.co/600x400/ffc107/black?text=Samsung", date: "2025-01-06", featured: false },
+            { id: 11, title: "Dining Table Set", price: 650, location: "Boston, MA", category: "furniture", image: "https://placehold.co/600x400/0dcaf0/white?text=Table", date: "2025-01-05", featured: false },
+            { id: 12, title: "IT Support Service", price: 120, location: "Denver, CO", category: "services", image: "https://placehold.co/600x400/6c757d/white?text=IT+Support", date: "2025-01-04", featured: false }
+        ];
+    </script>
+    <script src="assets/js/categories.js"></script>
+</body>
+</html>
